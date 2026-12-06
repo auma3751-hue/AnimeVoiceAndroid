@@ -21,10 +21,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
+          
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
-        
+        with:
+          accept-android-sdk-licenses: 'true'
+          log-accepted-android-sdk-licenses: 'false'
+          
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
